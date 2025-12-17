@@ -1,0 +1,8 @@
+body{
+    
+  background-image: linear-gradient(to top left, #FD7979,#FDACAC, #FFCDC9);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 800px;
+}
