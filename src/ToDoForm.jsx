@@ -148,11 +148,11 @@ const ToDoForm = () => {
     return (
         <div>
             <div className='bg-red-800 w-full py-5 '>
-                <h1 className='text-5xl text-amber-200 text-center'>Here your ToDo List</h1>
+                <h1 className='text-5xl text-amber-200 text-center animate__animated animate__backInDown'>Here your ToDo List</h1>
             </div>
 
             <form className="max-w-sm mx-auto mt-10 bg-red-800 py-12.5 px-7.5 rounded-2xl 
-            shadow-xl/30 black">
+            shadow-xl/30 black animate__animated animate__zoomIn">
                 <div className="mb-5">
                    {
                     edit ?
@@ -164,9 +164,8 @@ const ToDoForm = () => {
                    { 
                     edit ?
                     <input type="text" 
-                    value={udtValue} 
-                    id="email" 
-                    className="bg-neutral-secondary-medium text-amber-200 border-purple-950 border-2 text-heading text-sm rounded-4xl block w-full px-3 py-2.5 shadow-xs placeholder:text-gray-300"
+                    value={udtValue}  
+                    className="bg-neutral-secondary-medium text-amber-200 border-purple-950 border-2 text-heading text-sm rounded-4xl block w-full px-3 py-2.5 shadow-xs placeholder:text-gray-300 outline-none "
                      placeholder="Update the Task " 
                      onChange={(e)=> SetUdtValue(e.target.value)}
                      />
@@ -174,8 +173,7 @@ const ToDoForm = () => {
                     <input 
                     type="text" 
                     value={Task} 
-                    id="email" 
-                    className="bg-neutral-secondary-medium text-amber-200 border-black border-2 text-heading text-sm rounded-4xl block w-full px-3 py-2.5 shadow-xs placeholder:text-gray-300" 
+                    className="bg-neutral-secondary-medium text-amber-200 border-black border-2 text-heading text-sm rounded-4xl block w-full px-3 py-2.5 shadow-xs placeholder:text-gray-300 outline-none" 
                     placeholder="Enter the Task " 
                     onChange={handleChange} />
                     }
